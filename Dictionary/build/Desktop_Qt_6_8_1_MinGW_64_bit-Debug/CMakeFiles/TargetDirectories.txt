@@ -1,0 +1,5 @@
+D:/Dictionary/Dictionary/build/Desktop_Qt_6_8_1_MinGW_64_bit-Debug/CMakeFiles/Dictionary.dir
+D:/Dictionary/Dictionary/build/Desktop_Qt_6_8_1_MinGW_64_bit-Debug/CMakeFiles/edit_cache.dir
+D:/Dictionary/Dictionary/build/Desktop_Qt_6_8_1_MinGW_64_bit-Debug/CMakeFiles/rebuild_cache.dir
+D:/Dictionary/Dictionary/build/Desktop_Qt_6_8_1_MinGW_64_bit-Debug/CMakeFiles/Dictionary_autogen_timestamp_deps.dir
+D:/Dictionary/Dictionary/build/Desktop_Qt_6_8_1_MinGW_64_bit-Debug/CMakeFiles/Dictionary_autogen.dir

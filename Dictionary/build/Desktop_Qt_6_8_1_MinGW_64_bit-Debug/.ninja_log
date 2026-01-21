@@ -1,0 +1,18 @@
+# ninja log v6
+18	1334	7557360869138350	Dictionary_autogen/timestamp	c8e33328eff4b91d
+18	1334	7557360869138350	Dictionary_autogen/mocs_compilation.cpp	c8e33328eff4b91d
+18	1334	7557360869138350	D:/Dictionary/Dictionary/build/Desktop_Qt_6_8_1_MinGW_64_bit-Debug/Dictionary_autogen/timestamp	c8e33328eff4b91d
+18	1334	7557360869138350	D:/Dictionary/Dictionary/build/Desktop_Qt_6_8_1_MinGW_64_bit-Debug/Dictionary_autogen/mocs_compilation.cpp	c8e33328eff4b91d
+1357	4478	7557360870625932	CMakeFiles/Dictionary.dir/linkedlist.cpp.obj	12d477569b5762cf
+1340	5744	7557360870458594	CMakeFiles/Dictionary.dir/Dictionary_autogen/mocs_compilation.cpp.obj	ffaf6bfd9297c29d
+1352	6134	7557360870580616	CMakeFiles/Dictionary.dir/mainwindow.cpp.obj	9c2d308be8cd0155
+1346	7817	7557360870520497	CMakeFiles/Dictionary.dir/main.cpp.obj	7925f7b7c694d68f
+7818	8416	7557360935236275	Dictionary.exe	3cc5d6b4f5c944ba
+20	275	7562261787245370	Dictionary_autogen/timestamp	c8e33328eff4b91d
+20	275	7562261787245370	Dictionary_autogen/mocs_compilation.cpp	c8e33328eff4b91d
+20	275	7562261787245370	D:/Dictionary/Dictionary/build/Desktop_Qt_6_8_1_MinGW_64_bit-Debug/Dictionary_autogen/timestamp	c8e33328eff4b91d
+20	275	7562261787245370	D:/Dictionary/Dictionary/build/Desktop_Qt_6_8_1_MinGW_64_bit-Debug/Dictionary_autogen/mocs_compilation.cpp	c8e33328eff4b91d
+302	2608	7562261790063121	CMakeFiles/Dictionary.dir/linkedlist.cpp.obj	12d477569b5762cf
+295	4099	7562261789989186	CMakeFiles/Dictionary.dir/mainwindow.cpp.obj	9c2d308be8cd0155
+287	5714	7562261789914831	CMakeFiles/Dictionary.dir/main.cpp.obj	7925f7b7c694d68f
+5714	6573	7562261844190635	Dictionary.exe	3cc5d6b4f5c944ba
